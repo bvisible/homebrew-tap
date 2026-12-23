@@ -1,6 +1,6 @@
 cask "relais" do
-  version "0.3.4"
-  sha256 "00be5a668720f1a247dc746aac1b74d8e05e2efffd751c77afad85182476aa6b"
+  version "0.3.5"
+  sha256 "4378afcbed1bfdc60cfe325bc3c166a2a5d645760adc39f809f3a35b38c7915b"
 
   url "https://github.com/bvisible/relais/releases/download/v#{version}/Relais-#{version}-universal.dmg"
   name "Relais"
